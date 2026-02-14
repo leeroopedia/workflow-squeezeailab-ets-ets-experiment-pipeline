@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Experiment outputs
+exp_results/
+*.log
+
+# Model weights
+*.bin
+*.pt
+*.pth
+*.safetensors
+
+# Data files
+*.jsonl
+*.json
+!config/**/*.yaml
+
+# OS
+.DS_Store
+Thumbs.db

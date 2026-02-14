@@ -1,0 +1,15 @@
+# Default ETS hyperparameters
+# See config/experiments/ for width-specific configurations
+
+temperature: 1.0              # Sampling temperature for generation
+max_step_tokens: 256          # Maximum tokens per solution step
+max_tokens: 1024              # Maximum total tokens per trajectory
+select_method: "softmax_costmodel"  # ETS selection strategy
+num_threads: 8                # SGLang parallel threads
+softmax_temperature: 0.2      # Temperature for softmax score allocation
+reward_model_type: "llemma"   # PRM model type
+policy_model_type: "llemma"   # Policy model type (llemma/mistral/llama)
+store_path: ./exp_results/default/  # Directory for per-question result files
+width: 16                     # Number of candidate trajectories
+lambdac: 1.0                  # Cost penalty weight (encourages KV cache sharing)
+lambdas: 1.5                  # Diversity penalty weight (sentence embedding clustering)
